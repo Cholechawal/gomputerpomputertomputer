@@ -1,0 +1,36 @@
+# Simulation
+/build/
+obj_dir/
+*.vcd
+*.fst
+
+# Vivado / Vitis
+.Xil/
+*.jou
+*.log
+*.str
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.bit
+*.bin
+*.ltx
+*.dcp
+*.xsa
+
+# Compiled software
+*.o
+*.a
+*.elf
+
+# Game data (copyrighted; keep it out of the repo)
+*.wad
+*.WAD
+
+# Python, editors, local settings
+__pycache__/
+.vscode/
+.claude/settings.local.json

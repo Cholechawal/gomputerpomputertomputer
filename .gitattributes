@@ -1,0 +1,3 @@
+# The repo is used from both Windows and WSL. Keep LF everywhere, because
+# CRLF breaks Makefiles and shell scripts on Linux.
+* text=auto eol=lf
