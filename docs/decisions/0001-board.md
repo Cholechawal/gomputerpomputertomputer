@@ -23,9 +23,15 @@ I can replace this with my own SD driver on the RISC-V (Phase 4/6).
 ### Video
 Start with VGA, since it's just counters and DACs. HDMI is a stretch goal.
 
-## Home board: cheap FPGA (~₹1000)
-Use: RTL bring-up, UART, peripherals, quick experiments when not in the lab.
-Check before buying: LUT count, onboard RAM/PSRAM, open-source toolchain support.
+## Home board: Sipeed Tang Nano 9K (chosen, not bought yet)
+- Part: **GW1NR-LV9QN88PC6/I5** (Gowin): 8,640 LUT4, 6,480 FFs, ~486 Kbit block RAM
+- 8 MB PSRAM, 27 MHz clock, HDMI, SD slot, USB-JTAG and USB-UART on board
+- Use: testing modules separately (UART, timer, GPIO, SPI/SD, HDMI test patterns)
+  and probably a simple RV32IM core running from block RAM
+- **Not a Doom target:** a 320x200 8-bit framebuffer (512 Kbit) alone exceeds its block RAM
+
+Alternative: Tang Nano 20K (20,736 LUT4, ~828 Kbit block RAM, 8 MB SDRAM). More
+headroom, but it costs more, and the ZedBoard already covers the full system.
 
 ## Rules this creates
 - Keep RTL **vendor-neutral**: no vendor primitives in `rtl/`; put board-specific
